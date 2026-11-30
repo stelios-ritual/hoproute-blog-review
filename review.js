@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-copy-link]').forEach(button=>button.addEventListener('click',async()=>{const url=new URL(location.href);url.hash='';try{await navigator.clipboard.writeText(url.href);button.textContent='Link copied';setTimeout(()=>button.textContent='Copy article link',2200)}catch{button.textContent='Copy the URL from your address bar'}}));

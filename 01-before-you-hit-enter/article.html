@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Meet HopRoute, an AI VPN that separates supported requests from your personal upstream provider account, home IP and billing relationship.">
+<title>The second before you hit Enter — HopRoute</title>
+<style>
+:root { color-scheme: light; --paper:#f5f1e8; --ink:#292d27; --soft:#5b6158; --rule:#d5d0c4; --green:#334c3a; }
+* { box-sizing:border-box; }
+html { background:var(--paper); -webkit-text-size-adjust:100%; }
+body { margin:0; color:var(--ink); font-family:Georgia, 'Times New Roman', serif; }
+a { color:var(--green); text-underline-offset:0.18em; }
+a:focus-visible { outline:3px solid #a57c60; outline-offset:6px; }
+.masthead { max-width:1200px; margin:0 auto; padding:31px 48px 23px; display:flex; align-items:center; border-bottom:1px solid var(--rule); }
+.brand { display:inline-flex; gap:11px; align-items:center; font:650 19px/1.2 ui-sans-serif, system-ui, sans-serif; letter-spacing:-.045em; }
+.brand svg { flex:none; }
+main { padding:76px 28px 80px; }
+.article-header { max-width:1020px; margin:0 auto 62px; }
+.eyebrow { margin:0 0 26px; font:600 11px/1.4 ui-sans-serif, system-ui, sans-serif; text-transform:uppercase; letter-spacing:.2em; color:var(--soft); }
+h1 { max-width:1000px; margin:0; font-size:clamp(52px, 6.8vw, 91px); font-weight:400; line-height:1.045; letter-spacing:-.052em; text-wrap:balance; }
+.deck { max-width:680px; margin:30px 0 0; font-size:clamp(21px, 2.1vw, 25px); line-height:1.5; color:var(--soft); }
+.article-body { max-width:680px; margin:0 auto; font-size:20px; line-height:1.68; }
+p { margin:0 0 1.28em; }
+.article-body > p:first-child { font-size:24px; line-height:1.5; }
+h2 { margin:2.15em 0 .85em; font-size:32px; line-height:1.2; font-weight:400; letter-spacing:-.03em; text-wrap:balance; }
+strong { font-weight:700; }
+blockquote { margin:42px 0; padding:6px 0 6px 26px; border-left:2px solid #a57c60; font-size:31px; line-height:1.3; letter-spacing:-.025em; }
+blockquote p { margin:0; }
+.request-figure { margin:44px 0 50px; padding:25px 22px 22px; background:#eeeadf; border:1px solid var(--rule); border-radius:8px; }
+.request-figure h3 { margin:0; font:500 16px/1.5 ui-sans-serif, system-ui, sans-serif; text-align:center; letter-spacing:-.01em; }
+.request-figure > svg { display:block; width:100%; max-width:460px; height:auto; margin:10px auto 6px; overflow:visible; }
+.diagram-text { font:17px ui-sans-serif, system-ui, sans-serif; fill:#292d27; }
+.diagram-label { font:14px ui-sans-serif, system-ui, sans-serif; fill:#755940; }
+.diagram-result { font:600 18px ui-sans-serif, system-ui, sans-serif; fill:#334c3a; }
+figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system-ui, sans-serif; color:var(--soft); text-align:center; }
+.cta-row { margin:36px 0 0; }
+.cta { display:inline-flex; align-items:center; justify-content:center; gap:20px; max-width:100%; padding:16px 22px; border-radius:4px; background:var(--green); color:#fffdf8; font:600 15px/1.5 ui-sans-serif, system-ui, sans-serif; text-decoration:none; }
+.cta svg { flex:none; }
+.cta:hover { background:#263d2c; }
+.page-end { max-width:1200px; margin:0 auto; padding:0 48px 33px; }
+.page-end::before { content:''; display:block; height:1px; background:var(--rule); }
+@media (max-width:650px) {
+ .masthead { margin:0 22px; padding:22px 0 20px; }
+ main { padding:45px 23px 58px; }
+ .article-header { margin-bottom:40px; }
+ .eyebrow { margin-bottom:20px; font-size:10px; }
+ h1 { font-size:clamp(46px, 12.5vw, 65px); line-height:1.04; }
+ .deck { margin-top:24px; font-size:21px; line-height:1.45; }
+ .article-body { font-size:18px; line-height:1.7; }
+ .article-body > p:first-child { font-size:22px; }
+ h2 { margin-top:1.9em; font-size:29px; }
+ blockquote { margin:34px 0; padding-left:20px; font-size:28px; }
+ .request-figure { margin:34px 0 40px; padding:22px 10px 20px; }
+ .request-figure h3 { font-size:15px; }
+ .request-figure > svg { margin-top:14px; }
+ .page-end { padding:0 23px 25px; }
+}
+@media print {
+ html { background:white; }
+ .masthead { padding-top:0; }
+ main { padding-top:35px; }
+ h1 { font-size:52px; }
+ .article-body { font-size:12pt; }
+ h2 { break-after:avoid; }
+ .request-figure, blockquote, .cta-row { break-inside:avoid; }
+ .cta { color:var(--ink); background:transparent; border:1px solid var(--rule); }
+}
+
+/* hoproute-flow-styles:start */
+.hr-flow { --flow-ink:#293e2e; --flow-muted:#586455; --flow-paper:#eeeadf; --flow-line:#c8cbbd; --flow-accent:#355b40; margin:38px 0 44px; padding:25px; background:var(--flow-paper); border:1px solid #d5d0c4; border-radius:7px; color:var(--flow-ink); font-family:Arial,"Liberation Sans",sans-serif; }
+.hr-flow .hr-kicker { display:block; color:var(--flow-muted); font:600 10px/1.5 "Courier New",monospace; letter-spacing:.12em; text-transform:uppercase; margin-bottom:9px; }
+.hr-flow h3 { margin:0 0 17px; font:500 26px/1.2 Georgia,serif; letter-spacing:-.035em; text-align:left; }
+.hr-flow .hr-example { margin:0 0 20px; padding:12px 15px; background:#faf8f1; border-left:3px solid #a57c60; font-size:14px; line-height:1.5; }
+.hr-flow .hr-example small { display:block; margin-bottom:3px; font-size:11px; color:var(--flow-muted); }
+.hr-lanes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.hr-lane { min-width:0; padding:13px 3px; text-align:center; border-bottom:2px solid var(--flow-line); }
+.hr-lane b { display:block; font-size:15px; line-height:1.25; }
+.hr-lane small { display:block; margin-top:6px; font-size:11px; line-height:1.4; }
+.hr-lane.hr-gateway { color:#fffdf5; background:var(--flow-accent); border-color:var(--flow-accent); border-radius:4px 4px 0 0; }
+.hr-timeline { position:relative; isolation:isolate; padding:14px 0 9px; }
+.hr-timeline::before { content:""; position:absolute; z-index:-1; inset:0 33.333%; background:#e2e7da; }
+.hr-step { position:relative; padding:7px 0; min-height:57px; }
+.hr-step span { display:block; text-align:center; margin:0 6px 3px; font-size:12px; line-height:1.45; }
+.hr-step svg { display:block; width:100%; height:20px; overflow:visible; color:var(--flow-accent); }
+.hr-step.hr-return svg { color:#8c6344; }
+.hr-phase { font:600 11px/1.5 "Courier New",monospace; padding:15px 0 7px; color:var(--flow-muted); letter-spacing:.035em; }
+.hr-local { display:flex; gap:12px; align-items:center; border-top:1px dashed #a4ac9a; border-bottom:1px dashed #a4ac9a; padding:15px 5px; margin:5px 0; }
+.hr-local > svg { width:27px; height:27px; flex:none; color:var(--flow-accent); }
+.hr-local b { display:block; font-size:13px; line-height:1.5; }
+.hr-local small { display:block; font-size:12px; line-height:1.55; color:var(--flow-muted); }
+.hr-repeat { display:flex; align-items:center; gap:10px; margin:12px 0 16px; font-size:13px; line-height:1.5; }
+.hr-repeat svg { width:25px; height:25px; flex:none; }
+.hr-identity { padding:14px 17px; background:#dfe8da; border-left:3px solid var(--flow-accent); font-size:13px; line-height:1.55; margin:9px 0 18px; }
+.hr-identity strong { display:block; font-size:14px; margin-bottom:3px; }
+.hr-flow figcaption { margin:0; max-width:none; text-align:left; color:var(--flow-muted); font:12px/1.6 Arial,sans-serif; }
+.hr-trust-list { list-style:none; margin:6px 0 20px; padding:0; }
+.hr-trust-list li { display:grid; grid-template-columns:145px 1fr; gap:17px; padding:15px 0; border-bottom:1px solid var(--flow-line); }
+.hr-trust-list b { font-size:13px; line-height:1.5; }
+.hr-trust-list span { font-size:13px; line-height:1.5; }
+.hr-source { font:12px/1.6 Arial,sans-serif; }
+@media(max-width:650px) {
+ .hr-flow { margin:30px 0 36px; padding:20px 13px; }
+ .hr-flow h3 { font-size:24px; }
+ .hr-lanes { gap:4px; }
+ .hr-lane b { font-size:13px; }
+ .hr-lane small { font-size:11px; }
+ .hr-trust-list li { grid-template-columns:1fr; gap:3px; padding:12px 0; }
+ .hr-flow .hr-example { padding:10px 12px; }
+}
+@media print { .hr-flow { break-inside:avoid; } }
+/* hoproute-flow-styles:end */
+
+</style>
+<meta name="robots" content="noindex, nofollow, noarchive"><link rel="stylesheet" href="../review.css"></head>
+<body><nav class="review-bar" aria-label="Draft review"><a href="../index.html">All three drafts</a><span>Draft for colleague review</span><a href="#review-feedback">Feedback guidance</a><button type="button" data-copy-link>Copy article link</button></nav>
+<header class="masthead"><span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 7h7a7 7 0 0 1 7 7v5M5 7v12" fill="none" stroke="#334c3a" stroke-width="2.1"/><circle cx="5" cy="7" r="3" fill="#334c3a"/><circle cx="19" cy="19" r="3" fill="#334c3a"/></svg>HopRoute</span></header>
+<main>
+<article aria-labelledby="article-title">
+<header class="article-header">
+<p class="eyebrow">Introducing HopRoute</p>
+<h1 id="article-title">The second before you hit Enter</h1>
+<p class="deck">A prompt is often a piece of unfinished work. It shouldn&#x27;t have to travel under your personal provider account.</p>
+</header>
+<div class="article-body">
+<p>You&#x27;re six lines into a debugging prompt when you stop.</p>
+<p>You&#x27;ve pasted the failing function. Under it, you&#x27;ve added what you expected to happen, what actually happened, and a slightly irritated note about a workaround you don&#x27;t trust. You delete the note. Put part of it back. Replace a colleague&#x27;s name with ‘someone on the team.’</p>
+<p>The cursor blinks.</p>
+<p>The question is useful now. It&#x27;s also a small window into work that isn&#x27;t ready for an audience: an uncertain fix, a deadline, the part of the system you don&#x27;t quite understand yet.</p>
+<p>You want an answer. You&#x27;re less sure about tying the question to your everyday account.</p>
+<p>That&#x27;s a reasonable hesitation.</p>
+<p>A lot of what we bring to AI is ordinary, private work. We try out a sentence before we say it. We ask the basic question we&#x27;d rather not interrupt somebody with. The prompt gets useful precisely because we let some unfinished thinking show.</p>
+<p>Taking a name out of the prompt helps with what you&#x27;re telling the model. It doesn&#x27;t change the provider account you&#x27;re signed into, its billing relationship or the IP address your connection uses. Those are separate pieces of identity, and they deserve attention too.</p>
+<h2>A different identity at the other end</h2>
+<p>That&#x27;s why we&#x27;re introducing <strong>HopRoute, an AI VPN</strong>.</p>
+<p>HopRoute connects you to supported models in the Claude, GPT and Gemini families through shared gateways and pooled upstream accounts. The model provider sees the gateway IP and pooled account, rather than your home IP, personal provider account or billing card.</p>
+<p>A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. HopRoute carries the separation through to the upstream account and payment relationship.</p>
+<p>In chat, you can choose the gateway&#x27;s country. That&#x27;s where the onward connection starts; it doesn&#x27;t establish where the model runs or where its data resides. This connection carries supported AI requests, rather than all the traffic from your device.</p>
+<blockquote><p>The unfinished version of your work deserves a boundary, too.</p></blockquote>
+<!-- chat-flow:start -->
+<figure class="hr-flow" id="chat-flow" aria-labelledby="chat-flow-title">
+<span class="hr-kicker">01 / Chat</span><h3 id="chat-flow-title">One message. One reply.</h3>
+<div class="hr-example"><small>You ask</small>“Why is this function failing?”</div>
+<div class="hr-lanes"><div class="hr-lane"><b>Your chat</b><small>your question</small></div><div class="hr-lane hr-gateway"><b>HopRoute</b><small>gateway + pooled account</small></div><div class="hr-lane"><b>Model provider</b><small>processes the content</small></div></div>
+<div class="hr-timeline"><div class="hr-step "><span>Request: your message</span><svg viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M100 10H500M487 3L500 10L487 17" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="300" cy="10" r="4" fill="currentColor"/></svg></div><div class="hr-step hr-return"><span>Response: the model’s reply</span><svg viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M500 10H100M113 3L100 10L113 17" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="300" cy="10" r="4" fill="currentColor"/></svg></div></div>
+<div class="hr-identity"><strong>The provider sees the gateway IP and pooled account.</strong>The upstream connection uses the pool’s identity, rather than your home IP, personal provider account or billing card.</div>
+<figcaption>Conceptual chat flow. The request passes through HopRoute&#x27;s gateway and pooled account to the model provider; the response returns through HopRoute. The selected country is the gateway location, not a guarantee about inference location or data residency.</figcaption></figure>
+<!-- chat-flow:end -->
+<p>The model provider still processes what you submit. Names or other identifying details you put in a prompt aren&#x27;t automatically scrubbed. HopRoute doesn&#x27;t guarantee what a closed-source provider retains; retention controls depend on what that provider supports and the conditions attached.</p>
+<h2>Take that choice into your tools</h2>
+<p>The debugging question rarely ends in the chat window. An explanation turns into an edit. You want to try the fix where the code lives, or come back to chat to untangle the next decision.</p>
+<p>HopRoute lets you keep the <strong>same connection</strong> as you move between web chat and supported coding integrations, including Claude Code, Codex and OpenCode. Coding connectors may select a gateway automatically.</p>
+<p>Set Claude Code to use HopRoute, then give it the task. It can make several model calls while it works, sending context and tool results through the configured connection.</p>
+<!-- agent-flow:start -->
+<figure class="hr-flow" id="agent-flow" aria-labelledby="agent-flow-title">
+<span class="hr-kicker">02 / Agent</span><h3 id="agent-flow-title">You ask once. The agent keeps working.</h3>
+<div class="hr-example"><small>Your instruction to Claude Code</small>“Fix the failing test.”</div>
+<div class="hr-lanes"><div class="hr-lane"><b>Claude Code</b><small>your workspace</small></div><div class="hr-lane hr-gateway"><b>HopRoute</b><small>gateway + pooled account</small></div><div class="hr-lane"><b>Model provider</b><small>processes the content</small></div></div>
+<div class="hr-phase">MODEL CALL 01 · Get the next step</div>
+<div class="hr-timeline"><div class="hr-step "><span>Request: task + code context</span><svg viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M100 10H500M487 3L500 10L487 17" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="300" cy="10" r="4" fill="currentColor"/></svg></div><div class="hr-step hr-return"><span>Response: next step / tool request</span><svg viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M500 10H100M113 3L100 10L113 17" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="300" cy="10" r="4" fill="currentColor"/></svg></div></div>
+<div class="hr-local"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="4" width="26" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 11l5 4-5 4m9 0h7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><div><b>Claude Code runs a tool in your workspace.</b><small>For example: read a file, edit code, or run a test.</small></div></div>
+<div class="hr-phase">MODEL CALL 02 · Work with the result</div>
+<div class="hr-timeline"><div class="hr-step "><span>Request: tool result + task context</span><svg viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M100 10H500M487 3L500 10L487 17" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="300" cy="10" r="4" fill="currentColor"/></svg></div><div class="hr-step hr-return"><span>Response: next step / answer</span><svg viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M500 10H100M113 3L100 10L113 17" fill="none" stroke="currentColor" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="300" cy="10" r="4" fill="currentColor"/></svg></div></div>
+<div class="hr-repeat"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M24 12a10 10 0 1 0-1 10M24 4v8h-8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Repeat as needed through the configured HopRoute connection.</span></div>
+<div class="hr-identity"><strong>Gateway + pooled account on the upstream connection.</strong>Supported coding connectors may select the gateway automatically.</div>
+<figcaption>Conceptual model-call loop with Claude Code configured to use HopRoute. The provider sees the gateway and pooled account on each model call. Code excerpts and tool results included in requests still reach the provider. Claude Code manages its own working context; separate tool-service traffic is outside this diagram.</figcaption></figure>
+<!-- agent-flow:end -->
+<p>The connection also comes with a shared prepaid usage balance. Spending follows usage, with no required HopRoute subscription. Shadownet is a test-network beta; the beta uses test credit.</p>
+<h2>What backs the connection</h2>
+<p>The gateway and pooled account separate your personal upstream identity from the request. Other safeguards have narrower jobs.</p>
+<p>A trusted execution environment, or TEE, protects the handling of sealed provider credentials. Attestation can check the protected environment used for credential access. Ritual supplies the execution and settlement framework, with checkable commitments and settlement records.</p>
+<p>Those protections support the connection and the integrity of its accounting. They don&#x27;t prove how a model provider handles your prompt content.</p>
+<!-- trust-layers:start -->
+<figure class="hr-flow" id="trust-layers" aria-labelledby="trust-layers-title"><span class="hr-kicker">03 / What each layer protects</span><h3 id="trust-layers-title">Three jobs. Clear boundaries.</h3><ul class="hr-trust-list"><li><b>Shared gateway + pool</b><span>The provider-facing connection uses a gateway IP and pooled account.</span></li><li><b>TEE executor</b><span>Protected handling of sealed provider credentials.</span></li><li><b>Ritual blockchain</b><span>Checkable commitments and settlement records.</span></li></ul><figcaption>These layers protect the upstream identity, provider credentials and integrity of settlement records. They do not establish what a closed-source model provider retains.</figcaption></figure>
+<!-- trust-layers:end -->
+<h2>Try it on something unfinished</h2>
+<p>Bring one real task to HopRoute. The bug you&#x27;ve already spent too long trying to describe is a good place to start. Leave credentials and unnecessary identifying details out, and give the model the context it needs to help.</p>
+<p>You don&#x27;t have to make the prompt look finished before you ask for help. That was the reason for opening the window in the first place.</p>
+<p class="cta-row"><a class="cta" href="https://shadownet.hoproute.ai/app/">Try the Shadownet beta<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
+</div>
+</article>
+</main>
+<footer class="page-end" aria-label="End of article"></footer>
+<aside class="review-guidance" id="review-feedback"><h2>What would you change?</h2><p>Send feedback to the person who shared this page. Include the article title and a short quote so they can find the passage.</p><p>Which hook made you want to keep reading? Where did the story or diagram become unclear? What would you cut, change or challenge?</p><p>This is a reading copy; comments are not collected on this page.</p><p><a href="x-launch.html">Read the accompanying X drafts</a> · <a href="article.md" download>Download the article text</a></p></aside><script src="../review.js"></script></body>
+</html>
