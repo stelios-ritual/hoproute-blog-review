@@ -1,10 +1,14 @@
+HopRoute · An AI VPN for questions in progress
+
 # A question is not a confession.
 
-The question can be personal. Your connection can still give you some distance.
+Half of what you ask AI isn't what you believe. Sometimes you're just thinking out loud. You can explore a messy thought without putting it under your everyday provider account.
 
 You type a question about leaving your job. Then change it. You’re not ready to leave. You’re trying to work out why you keep thinking about it.
 
 Maybe the question is about a message you haven’t sent. Or an idea you want to argue with before deciding whether you believe it. An AI conversation gives you somewhere to put the messy first version.
+
+A search box might get a few keywords. An AI chat gets the unsent message, the reasons you keep rewriting it, and the question you still don't know how to ask.
 
 That can be useful. People rarely arrive at a good decision fully assembled.
 
@@ -17,6 +21,16 @@ If those exchanges are kept, then exposed or combined with other information, un
 ## Put a shared connection in between.
 
 HopRoute is a VPN made for AI requests. It routes supported conversations through shared regional gateways and provider accounts. Your home IP, personal provider account and billing card are not supplied as the upstream connection identity. The provider receives the connection from the gateway.
+
+**Same question. Different connection.**
+
+| At the upstream provider | Direct, with your own account | Through HopRoute |
+|---|---|---|
+| Connection | Your network's exit IP | A regional gateway IP |
+| Account | Your personal provider login | Pooled provider access |
+| Billing relationship | Your provider account's, if paid | No personal provider card attached to upstream access |
+
+The model receives the words in either case. If you include your name or other clues, those can still identify you. Provider retention policies still apply.
 
 An ordinary VPN can change the IP a service sees. If you then sign into your personal AI account, that account still identifies the session. HopRoute works at the AI app and API layer, using shared access in place of your personal provider account for configured requests.
 
@@ -61,9 +75,9 @@ Claude Code runs tools locally and keeps context under its own controls. Submitt
 
 ## Protect the handoff. Make the terms checkable.
 
-HopRoute uses Ritual’s capacity, execution and settlement framework. Chain commitments and accounting make execution records and terms harder to rewrite, and settlement checkable. This model-call path puts hashes, commitments and accounting metadata on chain rather than raw prompt text. The records help make execution and payment accountable.
+Someone has to account for the work done through a shared connection. Ritual records execution commitments and settlement, so those records can be checked and are harder to rewrite. This model-call path puts hashes, commitments and accounting metadata on chain rather than raw prompt text.
 
-Provider credentials are sealed to registered executors in hardware-isolated environments called TEEs. Attestation can check the identity and measurement of a protected environment before secrets are released. That gives delegated provider keys a protected home and limits where those secrets can be released.
+The shared provider keys also need protecting. They are sealed to registered executors in hardware-isolated environments called TEEs. Attestation can check the expected environment before a key is released. That limits where those delegated keys can be used.
 
 These layers support the shared connection in different ways. The gateway provides upstream access, the protected executor handles delegated credentials, and the chain makes settlement records checkable. You can understand the job of each part without treating a privacy label as an explanation.
 

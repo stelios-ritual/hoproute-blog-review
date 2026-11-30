@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Privacy is the point — HopRoute launch articles</title>
+  <title>An AI VPN — HopRoute launch articles</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; background: #f4f1ea; color: #1c2927; font-family: Arial, "Liberation Sans", sans-serif; }
@@ -35,6 +35,10 @@
     aside { margin-top: 56px; padding: 26px 30px; background: #e4e9df; display: grid; grid-template-columns: 200px 1fr; gap: 24px; }
     aside strong { font-size: 13px; text-transform: uppercase; letter-spacing: .09em; }
     aside p { margin: 0; max-width: 760px; line-height: 1.6; }
+    .share-graphic { margin-top: 44px; padding-top: 30px; border-top: 1px solid #c6ccc4; }
+    .share-graphic h2 { margin: 0 0 10px; }
+    .share-graphic p { max-width: 760px; line-height: 1.6; color: #4e5b52; }
+    .share-graphic img { display: block; width: 100%; max-width: 860px; height: auto; border: 1px solid #c6ccc4; }
     footer { display: flex; justify-content: space-between; gap: 24px; border-top: 1px solid #c6ccc4; margin-top: 42px; padding-top: 21px; color: #607166; font-size: 12px; line-height: 1.65; }
     @media (prefers-reduced-motion: reduce) { .preview img { transition: none; } }
     @media (max-width: 900px) { .page { padding: 28px; } .articles { gap: 18px; } h2 { font-size: 27px; } .description { min-height: 150px; } }
@@ -46,36 +50,37 @@
     <div class="masthead"><strong>HopRoute</strong><span>Blog drafts · colleague review</span></div>
     <header>
       <div class="eyebrow">Three stories. One privacy premise.</div>
-      <h1>Privacy is the point.</h1>
-      <p class="intro">Unfinished work. Personal questions. An agent working in the background. Each story makes the case for separating your AI requests from your home IP and personal provider account, and shows how HopRoute carries the conversation.</p>
+      <h1>An AI VPN.</h1>
+      <p class="intro">For unfinished work, half-formed thoughts, and agents reading your codebase. HopRoute sends supported AI requests through shared gateways and provider accounts, so your home IP and personal provider account aren't the identity used upstream.</p>
     </header>
     <section class="articles" aria-label="Launch article candidates">
       <article class="card">
-        <div class="label"><span>01 · Private work</span><span>Recommended lead</span></div>
+        <div class="label"><span>01 · Private work</span><span>Homepage / Product Hunt</span></div>
         <a class="preview" href="01-before-you-hit-enter/article.html" aria-label="Read the private-work article"><img src="01-before-you-hit-enter/preview-desktop.png" alt="Preview of the private-work article, with a warm paper and serif editorial design." width="1440" height="1000"></a>
         <h2><a href="01-before-you-hit-enter/article.html">The second before you hit Enter</a></h2>
-        <p class="description">Private work should not need your personal provider account attached to every request. The original story, with chat, agent-loop, and protection-layer diagrams.</p>
+        <p class="description">You paste a failing function, then pause. A broad introduction to why unfinished work needs distance from your personal AI account.</p>
         <a class="read" href="01-before-you-hit-enter/article.html">Read the article</a>
         <div class="files"><a href="01-before-you-hit-enter/x-launch.html">X hooks + thread</a><a href="01-before-you-hit-enter/article.md" download>Article text</a></div>
       </article>
       <article class="card">
-        <div class="label"><span>02 · Personal privacy</span><span>New article</span></div>
+        <div class="label"><span>02 · Personal privacy</span><span>Lead on X / LinkedIn</span></div>
         <a class="preview" href="04-not-your-biography/article.html" aria-label="Read the personal privacy article"><img src="04-not-your-biography/preview-desktop.png" alt="Preview of the article about personal questions and the freedom to change your mind." width="1440" height="1000"></a>
         <h2><a href="04-not-your-biography/article.html">A question is not a confession.</a></h2>
-        <p class="description">You were thinking out loud. The account attached to that question matters. A story about personal privacy and the freedom to change your mind.</p>
+        <p class="description">Half of what you ask AI isn't what you believe. A story about private questions, messy thoughts, and room to change your mind.</p>
         <a class="read" href="04-not-your-biography/article.html">Read the article</a>
         <div class="files"><a href="04-not-your-biography/x-launch.html">X hooks + thread</a><a href="04-not-your-biography/article.md" download>Article text</a></div>
       </article>
       <article class="card">
-        <div class="label"><span>03 · Agent privacy</span><span>New article</span></div>
+        <div class="label"><span>03 · Agent privacy</span><span>Developer X / HN</span></div>
         <a class="preview" href="05-the-agent-keeps-working/article.html" aria-label="Read the agent privacy article"><img src="05-the-agent-keeps-working/preview-desktop.png" alt="Preview of the article about privacy across an agent's repeated model calls." width="1440" height="1000"></a>
         <h2><a href="05-the-agent-keeps-working/article.html">You typed one sentence. Your agent kept talking.</a></h2>
-        <p class="description">One instruction becomes a long working conversation. Privacy needs to follow the code, context, tool results, and retries through every model call.</p>
+        <p class="description">One instruction can trigger model calls you never type. Each can carry your repo, test output, and a connection identity.</p>
         <a class="read" href="05-the-agent-keeps-working/article.html">Read the article</a>
         <div class="files"><a href="05-the-agent-keeps-working/x-launch.html">X hooks + thread</a><a href="05-the-agent-keeps-working/article.md" download>Article text</a></div>
       </article>
     </section>
-    <aside><strong>The shared argument</strong><p>An AI VPN protects the identity of the connection. Shared regional gateways and provider accounts separate requests from your home IP and personal provider account. Providers still process submitted content under their own policies. All three stories explain this boundary and the specific security and integrity roles of TEEs and the blockchain.</p></aside>
+    <aside><strong>What changes</strong><p>Direct use connects a prompt to your personal provider account and network exit IP. HopRoute uses a regional gateway IP and pooled provider access. The model still receives the words you send, including any personal details. Protected hardware handles provider keys; Ritual makes execution and settlement records checkable.</p></aside>
+    <section class="share-graphic" aria-labelledby="share-title"><h2 id="share-title">The connection, at a glance</h2><p>A shareable visual for the launch posts. It shows what changes upstream and the content boundary.</p><a href="social/connection-comparison.png" download><img src="social/connection-comparison.png" alt="Direct provider access uses your network exit IP, your provider login and your account's billing relationship if paid. HopRoute access uses a regional gateway IP, pooled provider access and no personal provider card upstream. The model receives the submitted prompt either way." width="1200" height="675"></a><p><a href="social/connection-comparison.png" download>Download the 1200 × 675 image</a></p></section>
     <aside><strong>For your feedback</strong><p>Pick the strongest opening. Flag anything unclear, unconvincing or too technical. Send the article title and a short quote with your suggested change to the person who shared this link. These pages are reading copies; comments are not collected here.</p></aside><footer><span>Drafts for review · anyone with the link can read.<br>Three current candidates, with diagrams and accompanying X copy.</span><span>HopRoute</span></footer>
   </main>
 </body>

@@ -1,64 +1,37 @@
-# X launch copy
+# Launch post
 
-## Launch post
+A question is not a confession. Half of what you ask AI is you thinking out loud. HopRoute is an AI VPN: shared gateways and provider accounts keep your personal AI login and home IP off the upstream connection. Try the Shadownet beta: https://shadownet.hoproute.ai/app/
 
-A question is not a confession.
+# Three alternative hooks
 
-HopRoute is an AI VPN: shared gateways and provider accounts separate upstream access from your personal provider account.
+- Your AI history has your unsent messages, your doubts, and the questions you haven't settled. Why attach your everyday account to all of it?
+- A search box gets keywords. AI gets the thought you are still trying to finish.
+- You can change your mind. Your personal AI-provider account doesn't need to witness every draft.
 
-Try the Shadownet beta (test credit): https://shadownet.hoproute.ai/app/
+# Five-post native thread
 
-Character count: 229.
+## Post 1
 
-## Three alternate hooks
-
-1. Your private question doesn’t need your personal provider account attached. (75 characters)
-2. A VPN changes your IP. Your personal AI account can still identify the session. (79 characters)
-3. You’re still thinking. Choose how the question reaches the model. (65 characters)
-
-## Five-post native thread
-
-### Post 1
-
-You ask about leaving your job. Then change the question. You’re not ready to leave. You’re trying to work out why you keep thinking about it.
+You type a question about leaving your job. Then you rewrite it. You're not ready to leave. You're trying to understand why you keep thinking about it.
 
 A question is not a confession.
 
-Character count: 175.
+## Post 2
 
-### Post 2
+A search box might get a few keywords. AI gets the unsent message and the reasoning you haven't worked out yet.
 
-An ordinary VPN can change the IP a service sees. If you sign into your personal AI account, that account still identifies the session.
+Your personal AI login can attach that unfinished thought to an account, a network connection, and sometimes a billing relationship.
 
-HopRoute works at the AI app/API layer, using shared gateway access and provider accounts.
+## Post 3
 
-Character count: 227.
+HopRoute is an AI VPN. It sends supported requests through shared gateways and provider accounts. Upstream access uses the gateway's IP and pooled account rather than your home IP or personal provider login.
 
-### Post 3
+## Post 4
 
-For configured requests, your home IP, personal provider account and billing card are not supplied as the upstream connection identity.
+The model still reads what you send. Put your name in the prompt and the content can identify you. The provider's own retention rules still apply.
 
-The provider receives the connection from a shared regional gateway.
+HopRoute changes the connection identity, which is one real, useful boundary.
 
-Character count: 205.
+## Post 5
 
-### Post 4
-
-The provider still processes your prompt as supplied. Personal details inside it can identify you; metadata can be correlated.
-
-HopRoute does not guarantee a closed-source provider’s retention practices. Identity separation has a specific job.
-
-Character count: 243.
-
-### Post 5
-
-Chat and configured coding tools can use the shared connection, including repeated model calls.
-
-Try the Shadownet beta. It uses test-network credit.
-https://shadownet.hoproute.ai/app/
-
-Character count: 184.
-
-## Internal publishing note
-
-Counts include the full literal URL, spaces and punctuation. The standalone post and thread are alternate formats. Copy only the post text. This version describes upstream identity separation, not provider-side content retention. Nothing has been published.
+Try a question you're still figuring out. You can choose the gateway country in chat; coding tools use automatic routing. The Shadownet beta uses test-network credit: https://shadownet.hoproute.ai/app/

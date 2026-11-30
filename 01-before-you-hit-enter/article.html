@@ -111,6 +111,19 @@ figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system
 @media print { .hr-flow { break-inside:avoid; } }
 /* hoproute-flow-styles:end */
 
+
+/* A plain-language comparison of the upstream connection. */
+.identity-compare{margin:36px 0 42px;padding:22px;background:#f3f4ee;border:1px solid #cbd4c7;color:#21352b;font-family:Arial,Helvetica,sans-serif}
+.identity-compare h3{margin:0 0 17px;font:600 21px/1.3 Arial,Helvetica,sans-serif;letter-spacing:-.02em}
+.identity-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.identity-compare-grid section{min-width:0;padding:17px;background:#fffdfa;border:1px solid #ced7ca}
+.identity-compare-grid section:last-child{background:#e8f0e7;border-color:#b1c8b6}
+.identity-compare .side-label{display:block;margin:0 0 15px;font:700 12px/1.4 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.identity-compare .line{margin:0 0 11px;font:14px/1.45 Arial,Helvetica,sans-serif}
+.identity-compare .line:last-child{margin-bottom:0}
+.identity-compare .line b{display:block;margin-bottom:2px;color:#5b6b5d;font:700 10px/1.4 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.identity-compare figcaption{max-width:none;margin:15px 0 0;color:#526357;text-align:left;font:12px/1.55 Arial,Helvetica,sans-serif}
+@media(max-width:650px){.identity-compare{margin:30px 0 36px;padding:17px}.identity-compare-grid{grid-template-columns:1fr}.identity-compare-grid section{padding:14px}.identity-compare h3{font-size:19px}}
 </style>
 <meta name="robots" content="noindex, nofollow, noarchive"><link rel="stylesheet" href="../review.css"></head>
 <body><nav class="review-bar" aria-label="Draft review"><a href="../index.html">All three drafts</a><span>Draft for colleague review</span><a href="#review-feedback">Feedback guidance</a><button type="button" data-copy-link>Copy article link</button></nav>
@@ -118,9 +131,9 @@ figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system
 <main>
 <article aria-labelledby="article-title">
 <header class="article-header">
-<p class="eyebrow">Introducing HopRoute</p>
+<p class="eyebrow">Introducing HopRoute · An AI VPN</p>
 <h1 id="article-title">The second before you hit Enter</h1>
-<p class="deck">A prompt is often a piece of unfinished work. It shouldn&#x27;t have to travel under your personal provider account.</p>
+<p class="deck">You&#x27;ve pasted a failing function and the workaround you don&#x27;t trust. Then you pause. That unfinished work doesn&#x27;t need your personal AI-provider account attached.</p>
 </header>
 <div class="article-body">
 <p>You&#x27;re six lines into a debugging prompt when you stop.</p>
@@ -135,6 +148,12 @@ figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system
 <p>That&#x27;s why we&#x27;re introducing <strong>HopRoute, an AI VPN</strong>.</p>
 <p>HopRoute connects you to supported models in the Claude, GPT and Gemini families through shared gateways and pooled upstream accounts. The model provider sees the gateway IP and pooled account, rather than your home IP, personal provider account or billing card.</p>
 <p>A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. HopRoute carries the separation through to the upstream account and payment relationship.</p>
+<figure class="identity-compare" aria-labelledby="private-work-identity-title private-work-identity-caption">
+<h3 id="private-work-identity-title">What goes with the prompt?</h3>
+<div class="identity-compare-grid">
+<section><span class="side-label">Direct · your own account</span><p class="line"><b>Connection</b>Your network's exit IP</p><p class="line"><b>Account</b>Your personal provider login</p><p class="line"><b>Billing relationship</b>Your provider account's, if paid</p></section>
+<section><span class="side-label">Through HopRoute</span><p class="line"><b>Connection</b>A regional gateway IP</p><p class="line"><b>Account</b>Pooled provider access</p><p class="line"><b>Billing relationship</b>No personal provider card attached to upstream access</p></section>
+</div><figcaption id="private-work-identity-caption">Either way, the model receives the prompt you send. Names or other details inside it can still identify you; the provider’s retention rules still apply.</figcaption></figure>
 <p>In chat, you can choose the gateway&#x27;s country. That&#x27;s where the onward connection starts; it doesn&#x27;t establish where the model runs or where its data resides. This connection carries supported AI requests, rather than all the traffic from your device.</p>
 <blockquote><p>The unfinished version of your work deserves a boundary, too.</p></blockquote>
 <!-- chat-flow:start -->
@@ -168,7 +187,7 @@ figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system
 <p>The connection also comes with a shared prepaid usage balance. Spending follows usage, with no required HopRoute subscription. Shadownet is a test-network beta; the beta uses test credit.</p>
 <h2>What backs the connection</h2>
 <p>The gateway and pooled account separate your personal upstream identity from the request. Other safeguards have narrower jobs.</p>
-<p>A trusted execution environment, or TEE, protects the handling of sealed provider credentials. Attestation can check the protected environment used for credential access. Ritual supplies the execution and settlement framework, with checkable commitments and settlement records.</p>
+<p>Provider keys need a protected place to be used. HopRoute handles sealed credentials in a trusted execution environment, or TEE; attestation can check that protected environment. Usage also needs a record people can check. Ritual supplies execution commitments and settlement records.</p>
 <p>Those protections support the connection and the integrity of its accounting. They don&#x27;t prove how a model provider handles your prompt content.</p>
 <!-- trust-layers:start -->
 <figure class="hr-flow" id="trust-layers" aria-labelledby="trust-layers-title"><span class="hr-kicker">03 / What each layer protects</span><h3 id="trust-layers-title">Three jobs. Clear boundaries.</h3><ul class="hr-trust-list"><li><b>Shared gateway + pool</b><span>The provider-facing connection uses a gateway IP and pooled account.</span></li><li><b>TEE executor</b><span>Protected handling of sealed provider credentials.</span></li><li><b>Ritual blockchain</b><span>Checkable commitments and settlement records.</span></li></ul><figcaption>These layers protect the upstream identity, provider credentials and integrity of settlement records. They do not establish what a closed-source model provider retains.</figcaption></figure>

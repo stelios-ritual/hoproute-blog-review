@@ -1,59 +1,37 @@
-# X launch copy
+# Launch post
 
-## Launch post
+You gave Claude Code one task. It may send code, test output, and retries in many model calls. HopRoute is an AI VPN for those calls: shared gateways and pooled access instead of your personal AI login. Try the Shadownet beta: https://shadownet.hoproute.ai/app/
 
-You typed one sentence. Your agent kept talking.
+# Three alternative hooks
 
-HopRoute routes model calls through shared gateways and pooled provider access, separating the connection from your home IP and personal provider account.
+- You typed one instruction. Your coding agent may send your repo to a model in dozens of smaller calls.
+- A coding agent doesn't stop after your first prompt. Where do the rest of its model calls go?
+- Your agent needs the stack trace. The upstream model account doesn't need to be yours.
 
-Try the Shadownet beta:
-https://shadownet.hoproute.ai/app/
+# Five-post thread
 
-## Three alternate hooks
+## Post 1
 
-1. Your agent needs context. Does every model connection need your personal provider identity too?
+You ask Claude Code to investigate a failing test. It reads a file, asks the model, tries a fix, runs a test, and sends the error back for another pass.
 
-2. One instruction. A whole agent loop. Give those calls a shared way out.
+You typed one sentence. A whole working conversation followed.
 
-3. A VPN for AI requests: gateway origin and pooled access for the calls your agent keeps making.
+## Post 2
 
-## Five-post thread
+Configure Claude Code's model connection through HopRoute. The task, selected code, tool results, and retries pass through shared gateway access on each configured model call. The replies return the same way.
 
-### 1/5
+## Post 3
 
-You ask Claude Code to investigate a failing test.
+HopRoute is an AI VPN for the agent loop. The upstream connection uses a gateway IP and pooled provider credentials, separate from your home IP and personal provider account.
 
-It reads code, asks the model, tries a change, runs a test, sends relevant output, tries again.
+The gateway is chosen automatically for standard coding connectors.
 
-One instruction starts a whole working conversation. The identity behind that connection matters.
+## Post 4
 
-### 2/5
+Your agent's code still reaches the model. HopRoute doesn't scrub names from prompts or control closed-provider retention. Content and metadata can connect calls.
 
-Configure Claude Code's model connection through HopRoute.
+The gain: the upstream account and gateway aren't your personal account and home network.
 
-Task/context → HopRoute → model.
-Response → HopRoute → Claude Code.
-Local tool work. Then another call.
+## Post 5
 
-Each model call uses gateway origin and pooled provider access.
-
-### 3/5
-
-The provider-facing connection uses the gateway's IP and pooled credentials, separate from your personal provider account and its billing relationship.
-
-This doesn't scrub names from prompts or make metadata unlinkable. Content can still identify you.
-
-### 4/5
-
-TEEs protect provider credentials. Ritual supports checkable execution and settlement records.
-
-Neither controls what a closed provider retains. The provider still processes content; retention depends on its policies and account settings.
-
-### 5/5
-
-Bring one real task to the Shadownet beta. Explain a function. Investigate a test. Work through a small fix.
-
-Configure your model connection through HopRoute and let the agent keep working.
-
-The beta uses test-network credit:
-https://shadownet.hoproute.ai/app/
+Try it on one real task: explain a function, investigate a test, or work through a small fix. The Shadownet beta uses test-network credit: https://shadownet.hoproute.ai/app/

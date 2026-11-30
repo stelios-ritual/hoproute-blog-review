@@ -1,8 +1,8 @@
-Introducing HopRoute
+Introducing HopRoute · An AI VPN
 
 # The second before you hit Enter
 
-A prompt is often a piece of unfinished work. It shouldn't have to travel under your personal provider account.
+You've pasted a failing function and the workaround you don't trust. Then you pause. That unfinished work doesn't need your personal AI-provider account attached.
 
 You're six lines into a debugging prompt when you stop.
 
@@ -27,6 +27,18 @@ That's why we're introducing **HopRoute, an AI VPN**.
 HopRoute connects you to supported models in the Claude, GPT and Gemini families through shared gateways and pooled upstream accounts. The model provider sees the gateway IP and pooled account, rather than your home IP, personal provider account or billing card.
 
 A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. HopRoute carries the separation through to the upstream account and payment relationship.
+
+<!-- identity-compare:start -->
+**What goes with the prompt?**
+
+| At the upstream provider | Direct, with your own account | Through HopRoute |
+|---|---|---|
+| Connection | Your network's exit IP | A regional gateway IP |
+| Account | Your personal provider login | Pooled provider access |
+| Billing relationship | Your provider account's, if paid | No personal provider card attached to upstream access |
+
+Either way, the model receives the prompt you send. Names or other details inside it can still identify you; the provider’s retention rules still apply.
+<!-- identity-compare:end -->
 
 In chat, you can choose the gateway's country. That's where the onward connection starts; it doesn't establish where the model runs or where its data resides. This connection carries supported AI requests, rather than all the traffic from your device.
 
@@ -93,7 +105,7 @@ The connection also comes with a shared prepaid usage balance. Spending follows 
 
 The gateway and pooled account separate your personal upstream identity from the request. Other safeguards have narrower jobs.
 
-A trusted execution environment, or TEE, protects the handling of sealed provider credentials. Attestation can check the protected environment used for credential access. Ritual supplies the execution and settlement framework, with checkable commitments and settlement records.
+Provider keys need a protected place to be used. HopRoute handles sealed credentials in a trusted execution environment, or TEE; attestation can check that protected environment. Usage also needs a record people can check. Ritual supplies execution commitments and settlement records.
 
 Those protections support the connection and the integrity of its accounting. They don't prove how a model provider handles your prompt content.
 

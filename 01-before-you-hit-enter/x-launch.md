@@ -1,37 +1,43 @@
 # Launch post
 
-Some prompts are just work you haven't figured out yet. HopRoute is an AI VPN: shared gateways and pooled accounts separate the upstream connection from your home IP and personal provider account. Try the Shadownet beta: https://shadownet.hoproute.ai/app/
+That second before you paste a half-finished fix into AI? You want help, not another prompt tied to your personal provider account. HopRoute is an AI VPN: shared gateways, pooled access, and a country switch for chat. Try the Shadownet beta: https://shadownet.hoproute.ai/app/
 
 # Three alternative hooks
 
-- The prompt is ready. You're still thinking about the account it's going through.
-
-- Your unfinished work deserves some distance from your personal provider account.
-
-- Choose the gateway. Let a shared upstream account carry the request.
+- You pasted the function. You deleted your coworker's name. Your finger is still hovering over Enter.
+- Your unfinished work deserves some distance from your personal AI account.
+- A VPN can change your IP. What about the AI account carrying the request?
 
 # Optional native X thread
 
 ## Post 1
 
-You've pasted the failing function, explained what you expected and removed a colleague's name. The prompt is ready. You hesitate anyway. You want help with the bug, and some distance from your everyday provider account.
+You've pasted the failing function. You explained the workaround you don't trust. Then you stopped with your finger over Enter.
+
+You want help with the bug. You don't need the request tied to your everyday AI-provider account.
 
 ## Post 2
 
-A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. The account and its billing relationship are another part of the connection.
+A regular VPN can change the IP a service sees. Sign into your own AI account, though, and the provider still knows which account made the request.
+
+That account can carry a billing relationship and a history of your work.
 
 ## Post 3
 
-HopRoute is an AI VPN. Supported requests pass through shared gateways and pooled upstream accounts. The provider sees the gateway IP and pooled account, rather than your home IP, personal provider account or billing card.
+HopRoute is an AI VPN. Supported requests go through shared gateways and pooled provider access. Your home IP, personal provider account, and provider billing card aren't the identity used on the upstream connection.
 
 ## Post 4
 
-Choose a gateway country in chat, then use the same connection in supported coding tools such as Claude Code, Codex and OpenCode. Coding connectors may auto-select a gateway. Gateway country doesn't establish model location or data residency.
+Choose a gateway country in chat. Connect supported coding tools such as Claude Code, Codex, and OpenCode too; those connectors choose a gateway automatically.
+
+The gateway country is where the onward connection starts. It isn't a promise about where the model runs.
 
 ## Post 5
 
-The model provider still processes what you submit. Identifying details in prompts aren't automatically scrubbed. HopRoute doesn't guarantee provider retention; controls depend on what the provider supports and the conditions attached.
+The model still receives the text you send. If you include names or other clues, they can identify you. A closed model provider's own retention rules still apply.
+
+The connection identity is the part HopRoute changes.
 
 ## Post 6
 
-Bring one real task. Leave credentials and unnecessary identifying details out. The Shadownet test-network beta uses test credit. Start with the bug you've been trying to explain: https://shadownet.hoproute.ai/app/
+Try it with one unfinished task. Leave credentials and unnecessary personal details out. The Shadownet beta uses test-network credit: https://shadownet.hoproute.ai/app/

@@ -1,6 +1,8 @@
+HopRoute · An AI VPN for the agent loop
+
 # You typed one sentence. Your agent kept talking.
 
-A coding agent can turn one instruction into a long conversation with a model. The identity behind that connection matters on every call.
+One instruction can send code, test output, and retries to a model again and again. The account behind that connection matters on every call.
 
 You leave Claude Code with a task: find out why the export fails, fix it, and run the tests.
 
@@ -17,6 +19,16 @@ That conversation can contain proprietary code, a half-formed decision, an embar
 ## The connection matters on every call
 
 HopRoute is a VPN built for AI requests. Supported model calls go through shared gateways and pooled provider access. The upstream connection uses the gateway's network origin and provider credentials, separating it from your home IP, personal provider account and that account's billing relationship.
+
+**Every model call carries a connection identity.**
+
+| At the upstream provider | Direct, with your own account | Claude Code configured through HopRoute |
+|---|---|---|
+| Connection | Your network's exit IP | A regional gateway IP |
+| Account | Your personal provider login | Pooled provider access |
+| Billing relationship | Your provider account's, if paid | No personal provider card attached to upstream access |
+
+The code and tool output your agent sends still reach the model. Those contents can identify you or connect calls; provider retention policies still apply.
 
 A regular VPN can change the network address a provider sees. Signing into your own provider account still supplies an account identity. HopRoute changes both parts of the connection: where the request comes from and whose provider credentials carry it.
 
@@ -42,9 +54,9 @@ That boundary is useful precisely because it's concrete. A request can arrive th
 
 ## Protection underneath the connection
 
-HopRoute seals supplier and provider credentials to registered executors in hardware-isolated environments called TEEs. This gives the keys a protected place to be handled. Attestation can check that an executor is the expected environment, matching the expected software, before a key is released.
+Shared provider keys need a protected place to be used. HopRoute seals supplier and provider credentials to registered executors in hardware-isolated environments called TEEs. Attestation can check the expected environment before a key is released.
 
-The Ritual blockchain coordinates capacity, execution and settlement. Commitments and accounting leave records that can be checked and are harder to rewrite. The model-call path puts hashes and route or settlement metadata on chain, rather than raw prompt text. The point is integrity of the execution and settlement record.
+The work and charges also need records people can check. Ritual coordinates capacity, execution and settlement. Commitments and accounting are harder to rewrite; the model-call path puts hashes and route or settlement metadata on chain, rather than raw prompt text.
 
 These safeguards have specific jobs. Protecting provider keys doesn't put the model itself inside an encrypted enclave. Parts of the path can handle plaintext. A blockchain record doesn't prove an answer correct, control provider retention or make funding anonymous. You also trust HopRoute at the routing hop.
 
