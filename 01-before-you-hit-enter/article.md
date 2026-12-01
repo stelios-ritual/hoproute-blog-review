@@ -2,9 +2,11 @@ Introducing HopRoute · An AI VPN
 
 # The second before you hit Enter
 
-You've pasted a failing function and the workaround you don't trust. Then you pause. That unfinished work doesn't need your personal AI-provider account attached.
+You paste a contract clause, a salary email, or a failing function. Then you pause. That unfinished work doesn't need your personal AI-provider account attached.
 
-You're six lines into a debugging prompt when you stop.
+The document is open. You have a question ready. The draft itself isn't ready for anyone else.
+
+Let's say it's the function. You're six lines into a debugging prompt when your finger hovers over Enter.
 
 You've pasted the failing function. Under it, you've added what you expected to happen, what actually happened, and a slightly irritated note about a workaround you don't trust. You delete the note. Put part of it back. Replace a colleague's name with ‘someone on the team.’
 
@@ -29,7 +31,7 @@ HopRoute connects you to supported models in the Claude, GPT and Gemini families
 A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. HopRoute carries the separation through to the upstream account and payment relationship.
 
 <!-- identity-compare:start -->
-**What goes with the prompt?**
+**Your question. A different account at the door.**
 
 | At the upstream provider | Direct, with your own account | Through HopRoute |
 |---|---|---|
@@ -37,8 +39,10 @@ A network VPN can change the IP address a service sees. Signing into your person
 | Account | Your personal provider login | Pooled provider access |
 | Billing relationship | Your provider account's, if paid | No personal provider card attached to upstream access |
 
-Either way, the model receives the prompt you send. Names or other details inside it can still identify you; the provider’s retention rules still apply.
+The upstream account and network origin change. Submitted content can still identify you, and provider retention rules still apply.
 <!-- identity-compare:end -->
+
+## Choose where your chat connection leaves from
 
 In chat, you can choose the gateway's country. That's where the onward connection starts; it doesn't establish where the model runs or where its data resides. This connection carries supported AI requests, rather than all the traffic from your device.
 

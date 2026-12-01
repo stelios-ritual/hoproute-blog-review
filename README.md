@@ -1,6 +1,6 @@
 # HopRoute blog drafts for review
 
-Three current article candidates, with explanatory diagrams and X launch drafts. The 2026-11-30 feedback revision brings the AI VPN message forward, adds a direct-vs-HopRoute visual to each article, and includes a shareable connection graphic on the gallery page. This repository contains only the shareable reading copies. Internal research, code audits and editor notes are excluded.
+Five article candidates, with explanatory diagrams and X launch drafts. The current set includes private work, personal questions, agent calls, the privacy tax of model choice, and gateway-country choice for chat. The gallery also includes a shareable connection graphic. This repository contains only the shareable reading copies. Internal research, code audits and editor notes are excluded.
 
 To give feedback, include the article title and a short quote, then send your suggestion to the person who shared the site.
 

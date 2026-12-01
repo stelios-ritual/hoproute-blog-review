@@ -1,10 +1,10 @@
 # Launch post
 
-That second before you paste a half-finished fix into AI? You want help, not another prompt tied to your personal provider account. HopRoute is an AI VPN: shared gateways, pooled access, and a country switch for chat. Try the Shadownet beta: https://shadownet.hoproute.ai/app/
+Before you paste a contract, salary email, or failing function into AI, you pause. You want help, not another prompt tied to your personal provider account. HopRoute is an AI VPN: shared gateways, pooled access, and a country switch for chat. https://shadownet.hoproute.ai/app/
 
 # Three alternative hooks
 
-- You pasted the function. You deleted your coworker's name. Your finger is still hovering over Enter.
+- You pasted the contract clause. Or the salary email. Or the function that won't pass. Your finger is still hovering over Enter.
 - Your unfinished work deserves some distance from your personal AI account.
 - A VPN can change your IP. What about the AI account carrying the request?
 
@@ -12,7 +12,7 @@ That second before you paste a half-finished fix into AI? You want help, not ano
 
 ## Post 1
 
-You've pasted the failing function. You explained the workaround you don't trust. Then you stopped with your finger over Enter.
+You pasted a contract clause, a salary email, or a failing function into AI. Then you stopped with your finger over Enter.
 
 You want help with the bug. You don't need the request tied to your everyday AI-provider account.
 
@@ -28,7 +28,7 @@ HopRoute is an AI VPN. Supported requests go through shared gateways and pooled 
 
 ## Post 4
 
-Choose a gateway country in chat. Connect supported coding tools such as Claude Code, Codex, and OpenCode too; those connectors choose a gateway automatically.
+Choose the country your chat connection leaves from. Connect coding tools like Claude Code, Codex, and OpenCode too; those connectors choose a gateway automatically.
 
 The gateway country is where the onward connection starts. It isn't a promise about where the model runs.
 

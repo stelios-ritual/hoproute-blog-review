@@ -126,17 +126,18 @@ figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system
 @media(max-width:650px){.identity-compare{margin:30px 0 36px;padding:17px}.identity-compare-grid{grid-template-columns:1fr}.identity-compare-grid section{padding:14px}.identity-compare h3{font-size:19px}}
 </style>
 <meta name="robots" content="noindex, nofollow, noarchive"><link rel="stylesheet" href="../review.css"></head>
-<body><nav class="review-bar" aria-label="Draft review"><a href="../index.html">All three drafts</a><span>Draft for colleague review</span><a href="#review-feedback">Feedback guidance</a><button type="button" data-copy-link>Copy article link</button></nav>
+<body><nav class="review-bar" aria-label="Draft review"><a href="../index.html">All five drafts</a><span>Draft for colleague review</span><a href="#review-feedback">Feedback guidance</a><button type="button" data-copy-link>Copy article link</button></nav>
 <header class="masthead"><span class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 7h7a7 7 0 0 1 7 7v5M5 7v12" fill="none" stroke="#334c3a" stroke-width="2.1"/><circle cx="5" cy="7" r="3" fill="#334c3a"/><circle cx="19" cy="19" r="3" fill="#334c3a"/></svg>HopRoute</span></header>
 <main>
 <article aria-labelledby="article-title">
 <header class="article-header">
 <p class="eyebrow">Introducing HopRoute · An AI VPN</p>
 <h1 id="article-title">The second before you hit Enter</h1>
-<p class="deck">You&#x27;ve pasted a failing function and the workaround you don&#x27;t trust. Then you pause. That unfinished work doesn&#x27;t need your personal AI-provider account attached.</p>
+<p class="deck">You paste a contract clause, a salary email, or a failing function. Then you pause. That unfinished work doesn&#x27;t need your personal AI-provider account attached.</p>
 </header>
 <div class="article-body">
-<p>You&#x27;re six lines into a debugging prompt when you stop.</p>
+<p>The document is open. You have a question ready. The draft itself isn&#x27;t ready for anyone else.</p>
+<p>Let&#x27;s say it&#x27;s the function. You&#x27;re six lines into a debugging prompt when your finger hovers over Enter.</p>
 <p>You&#x27;ve pasted the failing function. Under it, you&#x27;ve added what you expected to happen, what actually happened, and a slightly irritated note about a workaround you don&#x27;t trust. You delete the note. Put part of it back. Replace a colleague&#x27;s name with ‘someone on the team.’</p>
 <p>The cursor blinks.</p>
 <p>The question is useful now. It&#x27;s also a small window into work that isn&#x27;t ready for an audience: an uncertain fix, a deadline, the part of the system you don&#x27;t quite understand yet.</p>
@@ -148,12 +149,10 @@ figcaption { max-width:390px; margin:0 auto; font:13px/1.6 ui-sans-serif, system
 <p>That&#x27;s why we&#x27;re introducing <strong>HopRoute, an AI VPN</strong>.</p>
 <p>HopRoute connects you to supported models in the Claude, GPT and Gemini families through shared gateways and pooled upstream accounts. The model provider sees the gateway IP and pooled account, rather than your home IP, personal provider account or billing card.</p>
 <p>A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. HopRoute carries the separation through to the upstream account and payment relationship.</p>
-<figure class="identity-compare" aria-labelledby="private-work-identity-title private-work-identity-caption">
-<h3 id="private-work-identity-title">What goes with the prompt?</h3>
-<div class="identity-compare-grid">
-<section><span class="side-label">Direct · your own account</span><p class="line"><b>Connection</b>Your network's exit IP</p><p class="line"><b>Account</b>Your personal provider login</p><p class="line"><b>Billing relationship</b>Your provider account's, if paid</p></section>
-<section><span class="side-label">Through HopRoute</span><p class="line"><b>Connection</b>A regional gateway IP</p><p class="line"><b>Account</b>Pooled provider access</p><p class="line"><b>Billing relationship</b>No personal provider card attached to upstream access</p></section>
-</div><figcaption id="private-work-identity-caption">Either way, the model receives the prompt you send. Names or other details inside it can still identify you; the provider’s retention rules still apply.</figcaption></figure>
+<!-- identity-compare:start -->
+<figure class="identity-compare" aria-labelledby="private-work-identity-title private-work-identity-caption"><h3 id="private-work-identity-title">Your question. A different account at the door.</h3><div class="identity-compare-grid"><section><span class="side-label">Direct · your own account</span><p class="line"><b>Connection</b>Your network's exit IP</p><p class="line"><b>Account</b>Your personal provider login</p><p class="line"><b>Billing relationship</b>Your provider account's, if paid</p></section><section><span class="side-label">Through HopRoute</span><p class="line"><b>Connection</b>A regional gateway IP</p><p class="line"><b>Account</b>Pooled provider access</p><p class="line"><b>Billing relationship</b>No personal provider card attached to upstream access</p></section></div><figcaption id="private-work-identity-caption">The upstream account and network origin change. Submitted content can still identify you, and provider retention rules still apply.</figcaption></figure>
+<!-- identity-compare:end -->
+<h2>Choose where your chat connection leaves from</h2>
 <p>In chat, you can choose the gateway&#x27;s country. That&#x27;s where the onward connection starts; it doesn&#x27;t establish where the model runs or where its data resides. This connection carries supported AI requests, rather than all the traffic from your device.</p>
 <blockquote><p>The unfinished version of your work deserves a boundary, too.</p></blockquote>
 <!-- chat-flow:start -->

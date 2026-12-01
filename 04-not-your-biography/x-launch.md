@@ -5,7 +5,7 @@ A question is not a confession. Half of what you ask AI is you thinking out loud
 # Three alternative hooks
 
 - Your AI history has your unsent messages, your doubts, and the questions you haven't settled. Why attach your everyday account to all of it?
-- A search box gets keywords. AI gets the thought you are still trying to finish.
+- Temporary Chat can hide a conversation from your sidebar. It doesn't swap out the provider account you're signed into.
 - You can change your mind. Your personal AI-provider account doesn't need to witness every draft.
 
 # Five-post native thread
@@ -18,9 +18,7 @@ A question is not a confession.
 
 ## Post 2
 
-A search box might get a few keywords. AI gets the unsent message and the reasoning you haven't worked out yet.
-
-Your personal AI login can attach that unfinished thought to an account, a network connection, and sometimes a billing relationship.
+AI gets the unsent message, not just keywords. Temporary Chat can keep it out of your sidebar; it doesn't replace your provider login. That account still carries the request.
 
 ## Post 3
 

@@ -14,6 +14,8 @@ That can be useful. People rarely arrive at a good decision fully assembled.
 
 But consider what comes with the question when you use your own provider account. There’s the account itself. There may be a payment relationship, and the network connection you’re using. An intimate conversation arrives with a ready-made connection to your everyday identity.
 
+Temporary Chat can keep a conversation out of your sidebar. [OpenAI says](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt) it won't use a chat to improve models while it stays temporary, though it may keep a copy for up to 30 days. Useful control. Different job. You're still using your provider account.
+
 > The question is personal enough. You can put some distance between it and your provider account.
 
 If those exchanges are kept, then exposed or combined with other information, unfinished thoughts can become a very confident story about you. A draft resignation looks like a plan. An argument you were testing looks like a belief. The identity attached to the material makes that story easier to aim at a person.
@@ -30,7 +32,7 @@ HopRoute is a VPN made for AI requests. It routes supported conversations throug
 | Account | Your personal provider login | Pooled provider access |
 | Billing relationship | Your provider account's, if paid | No personal provider card attached to upstream access |
 
-The model receives the words in either case. If you include your name or other clues, those can still identify you. Provider retention policies still apply.
+The upstream account and network origin change. Words you submit can still identify you, and provider retention policies still apply.
 
 An ordinary VPN can change the IP a service sees. If you then sign into your personal AI account, that account still identifies the session. HopRoute works at the AI app and API layer, using shared access in place of your personal provider account for configured requests.
 
