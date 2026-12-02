@@ -20,7 +20,7 @@ That's a reasonable hesitation.
 
 A lot of what we bring to AI is ordinary, private work. We try out a sentence before we say it. We ask the basic question we'd rather not interrupt somebody with. The prompt gets useful precisely because we let some unfinished thinking show.
 
-Taking a name out of the prompt helps with what you're telling the model. It doesn't change the provider account you're signed into, its billing relationship or the IP address your connection uses. Those are separate pieces of identity, and they deserve attention too.
+Taking a name out helps with what you tell the model. Turning on a regular VPN can change the IP it sees. But if you're still signed in to your own AI account, that login—and any billing relationship—comes with the question.
 
 ## A different identity at the other end
 
@@ -28,7 +28,7 @@ That's why we're introducing **HopRoute, an AI VPN**.
 
 HopRoute connects you to supported models in the Claude, GPT and Gemini families through shared gateways and pooled upstream accounts. The model provider sees the gateway IP and pooled account, rather than your home IP, personal provider account or billing card.
 
-A network VPN can change the IP address a service sees. Signing into your personal provider account still identifies that account. HopRoute carries the separation through to the upstream account and payment relationship.
+HopRoute carries the separation through to the upstream account and payment relationship, not just the network address.
 
 <!-- identity-compare:start -->
 **Your question. A different account at the door.**

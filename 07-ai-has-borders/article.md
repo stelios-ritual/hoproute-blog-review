@@ -1,8 +1,8 @@
 HopRoute / The route is part of the story
 
-# Your AI request has a departure point.
+# AI has borders now.
 
-The country your chat request leaves from should be a choice you can see. HopRoute puts that choice in the chat connection.
+Your AI request has a departure point. In HopRoute chat, you can choose its gateway country.
 
 You land somewhere new. The phone changes time zones. Your work doesn't. You open an AI chat to finish a note you started before the flight.
 

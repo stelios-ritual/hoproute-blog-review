@@ -2,7 +2,7 @@ HopRoute / A different choice
 
 # Privacy shouldn't cost you the model you need.
 
-You can want a frontier model and still want distance between your questions and your personal provider account. Those are not opposing wishes.
+Some jobs need more than your laptop can comfortably run. They don't need your everyday AI account attached.
 
 The laptop fan starts up before the answer does. You watch a local model work through the first half of a messy question. It gives you something useful. Then it misses the part that mattered.
 

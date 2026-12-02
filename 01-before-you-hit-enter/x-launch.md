@@ -8,7 +8,35 @@ Before you paste a contract, salary email, or failing function into AI, you paus
 - Your unfinished work deserves some distance from your personal AI account.
 - A VPN can change your IP. What about the AI account carrying the request?
 
-# Optional native X thread
+# Regular-VPN audience thread
+
+## Post 1
+
+Your VPN is on. You open an AI service and sign in with your personal provider account.
+
+The IP may be masked. The account is still yours. It's like changing jackets, then handing over your name tag.
+
+## Post 2
+
+A normal VPN handles the network address. It doesn't replace the login or billing relationship you use at an AI provider. Keep asking under the same account, and the provider still has that account context.
+
+## Post 3
+
+HopRoute is an AI VPN for supported chat and coding calls. It uses shared gateways and pooled provider access, so the onward connection isn't made with your home IP or personal provider login.
+
+## Post 4
+
+In chat, choose the gateway country. Coding tools use automatic routing. If you use Claude Code through HopRoute, configured model calls follow the shared connection as the agent works.
+
+## Post 5
+
+This doesn't erase names in your prompt or decide what a closed model provider retains. It changes the account and network identity at the provider-facing connection.
+
+## Post 6
+
+Your regular VPN still does its job for other traffic. HopRoute covers this AI blind spot. Try the Shadownet beta with test credit: https://shadownet.hoproute.ai/app/
+
+# Private-work story thread
 
 ## Post 1
 
